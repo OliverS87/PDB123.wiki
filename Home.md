@@ -19,3 +19,4 @@ PDB123 requires Java >= 8.0. Download the precompiled .jar file from the "bin" f
 ### The main window
 Run PDB123 and `File -> Open` 2FDT.pdb. After importing and rendering has finished, the 2D and 3D structure are shown in the upper-right and lower-right window. The nucleotide sequence is shown in the upper-left above the status message window.
 ![PDB123 main window](https://github.com/OliverS87/PDB123/blob/master/img/PDB123_main.png)
+The 2D and 3D renderings can be rotated using the mouse. Ctrl+mouse translates the visualization and shift+mouse can be used to zoom. A click on a nucleotide in 1D, 2D or 3D highlights this position in all dimensions. Multiple nucleotides can be selected by holding the shift key. In 2D and 3D the hydrogen bond (and the donor/acceptor nucleotides) are highlighted on mouse click as well. In 3D, nucleotide components can be hidden using the check boxes on the bottom.
