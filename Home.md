@@ -31,3 +31,9 @@ _Low sensitivity_
 ![Low H.-bond detection sensitivity](https://github.com/OliverS87/PDB123/blob/master/img/PDB123_lowsens.png)
 _High sensitivity_
 ![High H-bond detection sensitivity](https://github.com/OliverS87/PDB123/blob/master/img/PDB123_highsens.png)
+
+**Pseudoknot detection**: When activated, PDB123's visualization includes non-nested hydrogen bonds ([more information](https://en.wikipedia.org/wiki/Pseudoknot)). Those hydrogen bonds will be marked green in the 2D representation. This feature is not yet fully tested and may produce some creative results.
+
+The **color by** radiobuttons switch the coloring scheme from nucleotide-specific to pyrimidine/purine-specific.
+
+The **color selection** buttons allow the definition of individual colors for selected and unselected nucleotides.
