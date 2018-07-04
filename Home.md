@@ -17,4 +17,5 @@ The following demonstrates all features of PDB123 using PDB structure [2FDT](htt
 PDB123 requires Java >= 8.0. Download the precompiled .jar file from the "bin" folder. Then start the application with `java -jar 123PDB.jar`. Alternatively, download the sources and compile 'javac GUI/Main/PDB123StartUp.java' and run 'java GUI.Main.PDB123StartUp' from within the src folder.
 
 ### The main window
-![main]( PDB123/img/PDB123_main.png )
+RUN PDB123 
+![PDB123 main window](https://github.com/OliverS87/PDB123/blob/master/img/PDB123_main.png)
