@@ -23,8 +23,11 @@ The 2D and 3D renderings can be rotated using the mouse. Ctrl+mouse translates t
 
 ### Settings window
 ![PDB123 settings window](https://github.com/OliverS87/PDB123/blob/master/img/PDB123_Settings.png)
-H-bond detection sensitivity defines the maximum allowed distance between potential donor/acceptor pairs for a hydrogen bond to be called. Lowering the sensitivity may reduce the number of detected bondings:
-Low sensitivity
+
+**H-bond detection sensitivity** defines the maximum allowed distance between potential donor/acceptor pairs for a hydrogen bond to be called. Lowering the sensitivity may reduce the number of detected bondings:
+
+
+_Low sensitivity_
 ![Low H.-bond detection sensitivity](https://github.com/OliverS87/PDB123/blob/master/img/PDB123_lowsens.png)
-High sensitivity
+_High sensitivity_
 ![High H-bond detection sensitivity](https://github.com/OliverS87/PDB123/blob/master/img/PDB123_highsens.png)
