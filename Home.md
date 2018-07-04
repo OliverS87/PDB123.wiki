@@ -2,10 +2,10 @@
 
 PDB123 was developed as a student project during my time at the University of Tuebingen. The software is miles away from being finished, but it gives a good impression about the possibilities of 3D rendering of biomolecules with the JavaFX framework.
 
-# What PDB123 does
+## What PDB123 does
 
 PDB123 reads RNA structures from files in [PDB file format](https://www.rcsb.org/pdb/static.do?p=file_formats/pdb/index.html). The coordinates stored in these files are used to display an interactive 3D rendering of the polynucleotide. Hydrogen bonds between complementary bases are predicted (and displayed) based on interatomic distances. 
 The predicted  basepairings are utilized to sketch the RNA secondary structure. Nucleotides can be highlighted in the 3D, 2D and '1D' representation. Highlighting events are passed through into all dimensions.
 
 ## What PDB123 does not
-PDB123 is not an editor. PDB input files are only displayed, edits are (currently) not possible. The 2D and '1D' renderings are created from atomic positions in 3D. It is not possible to generate the 3D rendering from 2D inputs. Exporting images or animations are not yet supported.
+PDB123 is not an editor. PDB input files are only displayed, edits are (currently) not possible. The 2D and '1D' renderings are created from atomic positions in 3D. It is not possible to generate the 3D rendering from 2D inputs. Exporting images or animations are not yet supported. The software currently only supports PDB files exclusively containing RNA chains. Loading other PDB files may result in an error. Also, thanks to the flexibility of the PDB format, not all RNA-only PDB files may load correctly. 
