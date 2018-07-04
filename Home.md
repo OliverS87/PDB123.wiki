@@ -14,8 +14,8 @@ PDB123 is not an editor. PDB input files are only displayed, edits are (currentl
 The following demonstrates all features of PDB123 using PDB structure [2FDT](http://www.rcsb.org/structure/2FDT) (2FDT.pdb).
 
 ### Installation
-PDB123 requires Java >= 8.0. Download the precompiled .jar file from the "bin" folder. Then start the application with `java -jar 123PDB.jar`. Alternatively, download the sources and compile 'javac GUI/Main/PDB123StartUp.java' and run 'java GUI.Main.PDB123StartUp' from within the src folder.
+PDB123 requires Java >= 8.0. Download the precompiled .jar file from the "bin" folder. Then start the application with `java -jar PDB123.jar`. Alternatively, download the sources and compile `javac GUI/Main/PDB123StartUp.java` and run `java GUI.Main.PDB123StartUp` from within the src folder.
 
 ### The main window
-RUN PDB123 
+Run PDB123 and `File -> Open` 2FDT.pdb. After importing and rendering has finished, the 2D and 3D structure are shown in the upper-right and lower-right window. The nucleotide sequence is shown in the upper-left above the status message window.
 ![PDB123 main window](https://github.com/OliverS87/PDB123/blob/master/img/PDB123_main.png)
