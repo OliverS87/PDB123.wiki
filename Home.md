@@ -12,3 +12,8 @@ PDB123 is not an editor. PDB input files are only displayed, edits are (currentl
 
 ## Getting started
 The following demonstrates all features of PDB123 using PDB structure [2FDT](http://www.rcsb.org/structure/2FDT) (2FDT.pdb).
+
+### Installation
+PDB123 requires Java >= 8.0. Download the precompiled .jar file from the "bin" folder. Then start the application with `java -jar 123PDB.jar`. Alternatively, download the sources and compile 'javac GUI/Main/PDB123StartUp.java' and run 'java GUI.Main.PDB123StartUp' from within the src folder.
+
+### The main window
