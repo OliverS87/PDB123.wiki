@@ -11,4 +11,4 @@ The predicted  basepairings are utilized to sketch the RNA secondary structure. 
 PDB123 is not an editor. PDB input files are only displayed, edits are (currently) not possible. The 2D and '1D' renderings are created from atomic positions in 3D. It is not possible to generate the 3D rendering from 2D inputs. Exporting images or animations are not yet supported. The software currently only supports PDB files exclusively containing RNA chains. Loading other PDB files may result in an error. Also, thanks to the flexibility of the PDB format, not all RNA-only PDB files may load correctly. 
 
 ## Getting started
-The following demonstrates all features of PDB123 using 
+The following demonstrates all features of PDB123 using PDB structure [2FDT](http://www.rcsb.org/structure/2FDT) (2FDT.pdb).
