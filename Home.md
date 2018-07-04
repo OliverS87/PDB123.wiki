@@ -37,3 +37,7 @@ _High sensitivity_
 The **color by** radiobuttons switch the coloring scheme from nucleotide-specific to pyrimidine/purine-specific.
 
 The **color selection** buttons allow the definition of individual colors for selected and unselected nucleotides.
+
+### Statistics
+PDB123 calculates some (simple) statistics for a loaded PDB file. The stats window is found in `View->Statistics`.
+![PDB123 statistics](https://github.com/OliverS87/PDB123/blob/master/img/PDB123_Stats.png)
